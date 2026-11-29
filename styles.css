@@ -77,7 +77,10 @@ footer {
 .footer-sports {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-block: 1px solid #c2c2c2;
+  border-top: 1px solid #c2c2c2;
+  border-bottom: 1px solid #c2c2c2;
+  border-left: 0 !important;
+  border-right: 0 !important;
   padding: 22px 0;
 }
 
@@ -88,11 +91,11 @@ footer {
   gap: 14px;
   font-size: 1.12rem;
   font-weight: bold;
-  border-right: 1px solid #cfcfcf;
+  border: 0 !important;
 }
 
-.footer-sports > div:last-child {
-  border-right: 0 !important;
+.footer-sports > div + div {
+  border-left: 1px solid #cfcfcf !important;
 }
 
 .footer-meta {
@@ -181,7 +184,10 @@ footer {
     grid-template-columns: 1fr 1fr;
     row-gap: 20px;
   }
-  .footer-sports > div:nth-child(2) {
-    border-right: 0 !important;
+  .footer-sports > div + div {
+    border-left: 0 !important;
+  }
+  .footer-sports > div:nth-child(even) {
+    border-left: 1px solid #cfcfcf !important;
   }
 }
