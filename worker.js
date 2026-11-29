@@ -49,7 +49,7 @@ export default {
           body: JSON.stringify({
             email: email,
             includeListIds: [2],
-            templateId: 1, // <-- ELLENŐRIZD: ide a megerősítő sablonod ID száma kell!
+            templateId: 4, // <-- ELLENŐRIZD: ide a megerősítő sablonod ID száma kell!
             redirectionUrl: "https://www.joinpeak.app/?confirmed=1"
           }),
         });
