@@ -10,7 +10,7 @@ const CORS_HEADERS = {
 };
 
 const LIST_ID = 2;
-const DOI_TEMPLATE_ID = 1; // Írd át, ha az új HTML sablonod más ID-t kapott!
+const DOI_TEMPLATE_ID = 5; // Írd át, ha az új HTML sablonod más ID-t kapott!
 
 export default {
   async fetch(request, env) {
