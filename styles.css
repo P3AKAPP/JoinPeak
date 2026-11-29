@@ -67,7 +67,7 @@ footer svg{flex:none}
  .carousel-controls .previous{right:calc(100% + 5px)}
  .carousel-controls .next{left:calc(100% + 5px)}
 }
-  footer {
+footer {
   display: block;
   border-block: 0;
   padding: 0;
@@ -81,7 +81,7 @@ footer svg{flex:none}
   padding: 22px 0;
 }
 
-.footer-sports div {
+.footer-sports > div {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -91,8 +91,8 @@ footer svg{flex:none}
   border-right: 1px solid #cfcfcf;
 }
 
-.footer-sports div:last-child {
-  border: 0;
+.footer-sports > div:last-child {
+  border-right: 0 !important;
 }
 
 .footer-meta {
@@ -181,8 +181,7 @@ footer svg{flex:none}
     grid-template-columns: 1fr 1fr;
     row-gap: 20px;
   }
-  .footer-sports div:nth-child(2) {
-    border: 0;
+  .footer-sports > div:nth-child(2) {
+    border-right: 0 !important;
   }
 }
-
