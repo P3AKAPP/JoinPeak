@@ -26,7 +26,7 @@ export default {
       const email = await verifyToken(token, env.BREVO_API_KEY);
 
       if (!email) {
-        return new Response("Érvénytelen vagy lejárt megerősítő link.", { status: 400 });
+        return new Response("Invalid or expired verification link.", { status: 400 });
       }
 
       // Valódi felvétel a 2-es listába -> ez indítja a Brevo Automation üdvözlő levelet
@@ -46,7 +46,7 @@ export default {
 
       if (!contactRes.ok) {
         const err = await contactRes.text();
-        return new Response("Hiba a feliratkozás véglegesítésekor: " + err, { status: 502 });
+        return new Response("Error finalizing subscription: " + err, { status: 502 });
       }
 
       return Response.redirect("https://www.joinpeak.app/?confirmed=1", 302);
@@ -65,12 +65,12 @@ export default {
       const email = (body.email || "").trim().toLowerCase();
 
       if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        return jsonResponse({ error: "Érvénytelen e-mail cím formátum." }, 400);
+        return jsonResponse({ error: "Invalid email address format." }, 400);
       }
 
       const domain = email.split("@")[1];
       if (DISPOSABLE_DOMAINS.has(domain)) {
-        return jsonResponse({ error: "Kérlek, használj valós, állandó e-mail címet." }, 400);
+        return jsonResponse({ error: "Please use a real, permanent email address." }, 400);
       }
 
       // Aláírt megerősítő link generálása
@@ -96,12 +96,12 @@ export default {
 
       if (!mailRes.ok) {
         const errText = await mailRes.text();
-        return jsonResponse({ error: "Nem sikerült elküldeni a megerősítő levelet.", details: errText }, 502);
+        return jsonResponse({ error: "Failed to send the confirmation email.", details: errText }, 502);
       }
 
       return jsonResponse({ success: true }, 200);
     } catch (err) {
-      return jsonResponse({ error: "Szerverhiba történt." }, 500);
+      return jsonResponse({ error: "A server error occurred." }, 500);
     }
   },
 };
