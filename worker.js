@@ -49,7 +49,7 @@ export default {
         return new Response("Error finalizing subscription: " + err, { status: 502 });
       }
 
-      return Response.redirect("https://www.joinpeak.app/?confirmed=1", 302);
+      return Response.redirect("https://www.joinpeak.app/success.html", 302);
     }
 
     // 2. ŰRLAP BEKÜLDÉSE -> MEGERŐSÍTŐ E-MAIL KÜLDÉSE (POST)
