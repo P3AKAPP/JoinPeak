@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Confirmed | PEAK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --peak-bg: #FFFFFF;
+            --peak-charcoal: #18181B;
+            --peak-charcoal-soft: #27272A;
+            --peak-muted: #52525B;
+            --peak-subtle: #71717A;
+            --peak-border: #E4E4E7;
+            --peak-surface: #FAFAFA;
+            --peak-green: #16A34A;
+            --peak-green-bg: #F0FDF4;
+            --peak-green-border: #BBF7D0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--peak-bg);
+            color: var(--peak-charcoal);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 28px 20px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .top-bar {
+            max-width: 960px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-mark {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 15px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--peak-charcoal);
+            text-decoration: none;
+        }
+
+        .brand-triangle {
+            width: 0;
+            height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--peak-charcoal);
+            transform: translateY(-1px);
+        }
+
+        .status-pill {
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--peak-green);
+            background: var(--peak-green-bg);
+            border: 1px solid var(--peak-green-border);
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        .main-wrapper {
+            max-width: 520px;
+            width: 100%;
+            margin: 48px auto;
+        }
+
+        .card {
+            background: var(--peak-bg);
+            border: 1px solid var(--peak-border);
+            border-radius: 6px;
+            padding: 40px 36px;
+        }
+
+        .eyebrow {
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--peak-subtle);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .eyebrow::before {
+            content: '';
+            display: inline-block;
+            width: 14px;
+            height: 1px;
+            background: var(--peak-charcoal);
+        }
+
+        .title-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .check-badge {
+            width: 34px;
+            height: 34px;
+            min-width: 34px;
+            border-radius: 50%;
+            background: var(--peak-green-bg);
+            border: 1px solid var(--peak-green-border);
+            color: var(--peak-green);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .check-badge svg {
+            width: 17px;
+            height: 17px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.15;
+            color: var(--peak-charcoal);
+        }
+
+        .lead {
+            font-size: 15.5px;
+            line-height: 1.6;
+            color: var(--peak-muted);
+            margin-bottom: 28px;
+        }
+
+        .detail-box {
+            background: var(--peak-surface);
+            border: 1px solid var(--peak-border);
+            border-left: 3px solid var(--peak-green);
+            border-radius: 4px;
+            padding: 16px 18px;
+            margin-bottom: 24px;
+        }
+
+        .detail-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--peak-charcoal);
+            margin-bottom: 4px;
+        }
+
+        .detail-text {
+            font-size: 13.5px;
+            line-height: 1.55;
+            color: var(--peak-muted);
+        }
+
+        .detail-text strong {
+            color: var(--peak-charcoal);
+            font-weight: 500;
+        }
+
+        .tab-note {
+            font-family: 'Space Mono', monospace;
+            font-size: 12px;
+            color: var(--peak-subtle);
+            padding-top: 18px;
+            border-top: 1px solid var(--peak-border);
+        }
+
+        footer {
+            max-width: 960px;
+            width: 100%;
+            margin: 0 auto;
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+            color: var(--peak-subtle);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        @media (max-width: 520px) {
+            .card {
+                padding: 28px 22px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="brand-mark">
+            <span class="brand-triangle" aria-hidden="true"></span>
+            <span>PEAK</span>
+        </div>
+        <span class="status-pill">Verified</span>
+    </header>
+
+    <main class="main-wrapper">
+        <section class="card">
+            <div class="eyebrow">Athlete Waitlist</div>
+
+            <div class="title-row">
+                <span class="check-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </span>
+                <h1>Email confirmed.</h1>
+            </div>
+
+            <p class="lead">
+                Your email address is verified. You are on the PEAK list for launch updates and early access.
+            </p>
+
+            <div class="detail-box">
+                <div class="detail-title">What happens next</div>
+                <p class="detail-text">
+                    We will reach out when invites open. If you miss an update, check your <strong>Promotions</strong> or <strong>Spam</strong> folder.
+                </p>
+            </div>
+
+            <p class="tab-note">You can close this browser tab now.</p>
+        </section>
+    </main>
+
+    <footer>
+        <span>© 2026 PEAK</span>
+        <span>Every sport. One summit.</span>
+    </footer>
+
+</body>
+</html>
