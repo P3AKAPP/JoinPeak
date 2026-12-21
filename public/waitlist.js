@@ -21,6 +21,23 @@ function showInfo(message) {
   status.textContent = message;
 }
 
+// --- A böngésző beépített űrlap-hibaüzenetei angolul (különben a böngésző nyelvén jelennek meg) ---
+const validationMessages = {
+  email: input => input.validity.valueMissing
+    ? 'Please enter your email address.'
+    : 'Please enter a valid email address, like you@example.com.',
+  consent: () => 'Please tick this box to join the waitlist.'
+};
+
+for (const input of form.querySelectorAll('input[required]')) {
+  const message = validationMessages[input.name];
+  if (!message) continue;
+  input.addEventListener('invalid', () => input.setCustomValidity(message(input)));
+  // Javítás után töröljük az egyéni üzenetet, hogy a böngésző újra ellenőrizhesse a mezőt.
+  input.addEventListener('input', () => input.setCustomValidity(''));
+  input.addEventListener('change', () => input.setCustomValidity(''));
+}
+
 // --- Cloudflare Turnstile: csak a gombnyomás után fut, angol nyelven ---
 // Láthatatlan marad, és csak akkor jelenik meg a gomb alatt, ha kattintás kell hozzá.
 let widgetId = null;
