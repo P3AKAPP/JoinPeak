@@ -173,3 +173,6 @@ footer {
     border-left: 1px solid #cfcfcf;
   }
 }
+
+/* Függőben lévő eredmény jelzése a kártyán */
+.record-foot .pending{color:#f97316}

@@ -1,259 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Email Confirmed | PEAK</title>
-    <meta name="robots" content="noindex">
-    <link rel="icon" href="/favicon.svg">
-    <style>
-        :root {
-            --peak-bg: #FFFFFF;
-            --peak-charcoal: #18181B;
-            --peak-charcoal-soft: #27272A;
-            --peak-muted: #52525B;
-            --peak-subtle: #71717A;
-            --peak-border: #E4E4E7;
-            --peak-surface: #FAFAFA;
-            --peak-green: #16A34A;
-            --peak-green-bg: #F0FDF4;
-            --peak-green-border: #BBF7D0;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: var(--peak-bg);
-            color: var(--peak-charcoal);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            padding: 28px 20px;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .top-bar {
-            max-width: 960px;
-            width: 100%;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .brand-mark {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            font-weight: 700;
-            font-size: 15px;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            color: var(--peak-charcoal);
-            text-decoration: none;
-        }
-
-        .brand-triangle {
-            width: 0;
-            height: 0;
-            border-left: 6px solid transparent;
-            border-right: 6px solid transparent;
-            border-bottom: 10px solid var(--peak-charcoal);
-            transform: translateY(-1px);
-        }
-
-        .status-pill {
-            font-family: monospace;
-            font-size: 11px;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--peak-green);
-            background: var(--peak-green-bg);
-            border: 1px solid var(--peak-green-border);
-            padding: 5px 10px;
-            border-radius: 4px;
-        }
-
-        .main-wrapper {
-            max-width: 520px;
-            width: 100%;
-            margin: 48px auto;
-        }
-
-        .card {
-            background: var(--peak-bg);
-            border: 1px solid var(--peak-border);
-            border-radius: 6px;
-            padding: 40px 36px;
-        }
-
-        .eyebrow {
-            font-family: monospace;
-            font-size: 11px;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--peak-subtle);
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .eyebrow::before {
-            content: '';
-            display: inline-block;
-            width: 14px;
-            height: 1px;
-            background: var(--peak-charcoal);
-        }
-
-        .title-row {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            margin-bottom: 16px;
-        }
-
-        .check-badge {
-            width: 34px;
-            height: 34px;
-            min-width: 34px;
-            border-radius: 50%;
-            background: var(--peak-green-bg);
-            border: 1px solid var(--peak-green-border);
-            color: var(--peak-green);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .check-badge svg {
-            width: 17px;
-            height: 17px;
-        }
-
-        h1 {
-            font-size: 32px;
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            line-height: 1.15;
-            color: var(--peak-charcoal);
-        }
-
-        .lead {
-            font-size: 15.5px;
-            line-height: 1.6;
-            color: var(--peak-muted);
-            margin-bottom: 28px;
-        }
-
-        .detail-box {
-            background: var(--peak-surface);
-            border: 1px solid var(--peak-border);
-            border-left: 3px solid var(--peak-green);
-            border-radius: 4px;
-            padding: 16px 18px;
-            margin-bottom: 24px;
-        }
-
-        .detail-title {
-            font-size: 13px;
-            font-weight: 600;
-            color: var(--peak-charcoal);
-            margin-bottom: 4px;
-        }
-
-        .detail-text {
-            font-size: 13.5px;
-            line-height: 1.55;
-            color: var(--peak-muted);
-        }
-
-        .detail-text strong {
-            color: var(--peak-charcoal);
-            font-weight: 500;
-        }
-
-        .tab-note {
-            font-family: monospace;
-            font-size: 12px;
-            color: var(--peak-subtle);
-            padding-top: 18px;
-            border-top: 1px solid var(--peak-border);
-        }
-
-        footer {
-            max-width: 960px;
-            width: 100%;
-            margin: 0 auto;
-            font-family: monospace;
-            font-size: 11px;
-            color: var(--peak-subtle);
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        @media (max-width: 520px) {
-            .card {
-                padding: 28px 22px;
-            }
-
-            h1 {
-                font-size: 26px;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Email confirmed | PEAK</title>
+<style>
+body{margin:0;background:#fafafa}
+</style>
 </head>
 <body>
-
-    <header class="top-bar">
-        <a class="brand-mark" href="/">
-            <span class="brand-triangle" aria-hidden="true"></span>
-            <span>PEAK</span>
-        </a>
-        <span class="status-pill">Verified</span>
-    </header>
-
-    <main class="main-wrapper">
-        <section class="card">
-            <div class="eyebrow">Athlete Waitlist</div>
-
-            <div class="title-row">
-                <span class="check-badge" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
-                </span>
-                <h1>Email confirmed.</h1>
-            </div>
-
-            <p class="lead">
-                Your email address is verified. You are on the PEAK list for launch updates and early access.
-            </p>
-
-            <div class="detail-box">
-                <div class="detail-title">What happens next</div>
-                <p class="detail-text">
-                    We will reach out when invites open. If you miss an update, check your <strong>Promotions</strong> or <strong>Spam</strong> folder.
-                </p>
-            </div>
-
-            <p class="tab-note">You can close this browser tab now.</p>
-        </section>
-    </main>
-
-    <footer>
-        <span>© 2026 PEAK</span>
-        <span>Every sport. One summit.</span>
-    </footer>
-
+<div style="min-height: 100vh; box-sizing: border-box; background: #fafafa; font-family: Arial, Helvetica, sans-serif; color: #181818; padding: 0 24px">
+<div style="max-width: 1326px; min-height: 100vh; margin: 0 auto; display: flex; flex-direction: column">
+<header style="display: flex; justify-content: space-between; align-items: center; padding: 30px 0; border-bottom: 1px solid #c4c4c4"><div style="display: flex; align-items: center; gap: 10px"><svg width="24" height="21" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 0L24 22H0Z" fill="#181818"></path></svg><span style="font-family: 'Arial Black', Arial, Helvetica, sans-serif; font-weight: 900; font-style: italic; font-size: 28px; line-height: 1; letter-spacing: -0.07em; color: #181818; padding-right: 3px">PEAK</span></div><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.1em; color: #181818; ">ACHIEVEMENT CLIMBER</span></header>
+<main style="flex-grow: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 80px; padding: 48px 0">
+<div style="flex: 1 1 560px; min-width: min(100%, 320px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; align-items: center; gap: 14px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #15803d; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11.5L9 16.5L18 6" fill="none" stroke="#ffffff" stroke-width="3"></path></svg></span><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 14px; line-height: 1.5; letter-spacing: 0.1em; color: #15803d; font-weight: 700">VERIFIED</span></div>
+<h1 style="margin: 0; font-size: clamp(58px, 7.8vw, 112px); line-height: 1; letter-spacing: -0.06em; font-weight: 700; color: #181818"><span style="display: block; padding-bottom: 0.1em">Email</span><span style="display: inline-block; background: #181818; color: #ffffff; padding: 0.02em 0.16em 0.12em 0.13em; white-space: nowrap">confirmed.</span></h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4a4a4a; max-width: 440px">Your email address is verified. You’re on the PEAK list for launch updates and early access.</p>
+<div style="border-bottom: 1px solid #c4c4c4"><div style="border-top: 1px solid #c4c4c4; padding: 16px 0; display: flex; flex-wrap: wrap; gap: 4px 24px"><span style="flex: 0 0 150px; font-size: 15px; line-height: 1.6; font-weight: 700">What happens next</span><span style="flex: 1 1 260px; font-size: 15px; line-height: 1.6; color: #4a4a4a">We’ll reach out when invites open.</span></div><div style="border-top: 1px solid #c4c4c4; padding: 16px 0; display: flex; flex-wrap: wrap; gap: 4px 24px"><span style="flex: 0 0 150px; font-size: 15px; line-height: 1.6; font-weight: 700">Missed an update?</span><span style="flex: 1 1 260px; font-size: 15px; line-height: 1.6; color: #4a4a4a">Check your <strong style="color: #181818">Promotions</strong> or <strong style="color: #181818">Spam</strong> folder.</span></div></div>
+</div>
+<div style="flex: 1 1 560px; min-width: min(100%, 320px)"><section style="position: relative; overflow: hidden; background: #181818; border-radius: 4px; box-sizing: border-box; min-height: clamp(300px, 38vw, 548px); padding: clamp(24px, 2.9vw, 42px); display: flex; flex-direction: column; justify-content: space-between; gap: 40px">
+<svg viewBox="0 0 330 564" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" style="position: absolute; right: 0; top: 0; width: 54%; height: 100%"><path d="M250 -10C110 170 110 380 205 580" fill="none" stroke="#444444" stroke-width="2.0"></path><path d="M267 -10C127 170 127 380 222 580" fill="none" stroke="#444444" stroke-width="1.75"></path><path d="M284 -10C144 170 144 380 239 580" fill="none" stroke="#444444" stroke-width="1.5"></path><path d="M301 -10C161 170 161 380 256 580" fill="none" stroke="#444444" stroke-width="1.25"></path><path d="M318 -10C178 170 178 380 273 580" fill="none" stroke="#444444" stroke-width="1.0"></path></svg>
+<div style="position: relative; display: flex; flex-direction: column; gap: 26px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><div style="display: flex; align-items: center; gap: 7px"><svg width="17" height="15" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 0L24 22H0Z" fill="#ffffff"></path></svg><span style="font-family: 'Arial Black', Arial, Helvetica, sans-serif; font-weight: 900; font-style: italic; font-size: 20px; line-height: 1; letter-spacing: -0.07em; color: #ffffff; padding-right: 3px">PEAK</span></div><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.1em; color: #ffffff; ">ACHIEVEMENT</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.1em; color: #ffffff; ">WAITLIST / EARLY ACCESS</span>
+<h2 style="margin: 0; font-size: clamp(52px, 6vw, 86px); line-height: 0.95; letter-spacing: -0.06em; font-style: italic; font-weight: 700; color: #ffffff">Early<br>waitlist.</h2></div></div>
+<div style="position: relative; border-top: 1px solid #6b6b6b; padding-top: 16px; display: flex; justify-content: space-between; gap: 12px"><span style="display: flex; align-items: center; gap: 7px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6.5L4.5 9.5L10.5 2" fill="none" stroke="#ffffff" stroke-width="2"></path></svg><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 12px; font-weight: 700; color: #ffffff">Verified</span></span><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 12px; color: #e0e0e0">Claim at launch</span></div>
+</section></div>
+</main>
+<footer style="border-top: 1px solid #c4c4c4; padding: 18px 0 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 12px; color: #565656">© 2026 PEAK · You can close this tab now.</span><span style="font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 12px; color: #565656">Every sport. One summit.</span></footer>
+</div></div>
 </body>
 </html>
