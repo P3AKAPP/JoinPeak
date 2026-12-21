@@ -10,7 +10,7 @@ h1 mark{display:inline-block;background:#191919;color:white;padding:0 .12em .055
 /* Űrlap: hibaüzenet és rejtett bot-csapda mező */
 .form-error{margin:12px 0 0;color:#b42318;font-size:.94rem;font-weight:600}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
-.cf-turnstile{margin-top:16px;min-height:65px}
+.turnstile-slot:not(:empty){margin:0 0 12px}
 
 /* Eredménykártya (carousel) */
 .record{
